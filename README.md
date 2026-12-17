@@ -51,7 +51,7 @@ verification boundary.
 Install stable Rust and Cargo, then clone the repository:
 
 ```sh
-git clone https://github.com/shahmeerkhaskhely8-bot/microverivm.git
+git clone https://github.com/shahmeer-khaskheli/microverivm.git
 cd microverivm
 ```
 
